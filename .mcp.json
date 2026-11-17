@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-tcgplayer-card-prices": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tcgplayer-card-prices"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
