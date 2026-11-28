@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-tcgplayer-card-prices",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for TCGplayer Card Prices: market prices for Pokemon, Magic, Yu-Gi-Oh!, and more.",
   "author": {
     "name": "Mamba Labs"
