@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-tcgplayer-card-prices",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for TCGplayer Card Prices: market prices for Pokemon, Magic, Yu-Gi-Oh!, and more.",
   "type": "module",
   "bin": {

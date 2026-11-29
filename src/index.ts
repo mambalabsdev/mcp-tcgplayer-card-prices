@@ -214,7 +214,7 @@ server.registerTool(
       "Get trading card prices from TCGplayer by search term, set, product line, or product ID. Returns one row per product with market price, lowest listing, listing count, set, card number, and rarity; with price points on, also market and median price per printing.",
     annotations: {
       title: "Get TCGplayer card prices",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
