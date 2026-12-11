@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get TCGplayer card prices",
     description:
-      "Get trading card prices from TCGplayer by search term, set, product line, or product ID. Returns one row per product with market price, lowest listing, listing count, set, card number, and rarity; with price points on, also market and median price per printing.",
+      "Get trading card prices from TCGplayer by search term, set, product line, or product ID. Returns one row per product with market price, lowest listing, the spread between them (price_spread_usd, price_spread_pct), listing count, set, card number, and rarity; with price points on, also market and median price per printing.",
     annotations: {
       title: "Get TCGplayer card prices",
       readOnlyHint: false,

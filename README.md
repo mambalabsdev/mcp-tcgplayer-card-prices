@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs TCGplayer Card Prices actor on Apify. TCGplayer
 
 ## What it does
 
-Takes card names, a set, a product line, or TCGplayer product IDs, and returns one row per product with market price, lowest listing, listing count, set, card number, and rarity. Price points add market and median prices per printing.
+Takes card names, a set, a product line, or TCGplayer product IDs, and returns one row per product with market price, lowest listing, the spread between them (`price_spread_usd`, `price_spread_pct`), listing count, set, card number, and rarity. Price points add market and median prices per printing.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
