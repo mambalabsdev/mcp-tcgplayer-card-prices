@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs TCGplayer Card Prices actor on Apify. TCGplayer card prices as rows.
 
+![TCGplayer Card Prices output sample](docs/screenshots/tcgplayer-card-prices.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
